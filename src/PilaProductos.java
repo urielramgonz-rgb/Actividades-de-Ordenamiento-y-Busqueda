@@ -35,4 +35,18 @@ public class PilaProductos {
         cima = cima.getSiguiente();
         return producto;
     }
+    /** Muestra los productos desde la cima hasta la base sin modificar la pila. */
+    public void mostrar() {
+        Nodo actual = cima;
+
+        if (actual == null) {
+            System.out.println("La pila esta vacia.");
+            return;
+        }
+
+        while (actual != null) {
+        System.out.println(actual.getDato());
+        actual = actual.getSiguiente();
+        }
+}
 }
